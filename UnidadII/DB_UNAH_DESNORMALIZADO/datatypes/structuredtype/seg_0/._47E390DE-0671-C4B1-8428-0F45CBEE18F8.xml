@@ -1,0 +1,10 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<StructuredType class="oracle.dbtools.crest.model.design.datatypes.StructuredType" name="StructuredType_1" directorySegmentName="seg_0" id="._47E390DE-0671-C4B1-8428-0F45CBEE18F8">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-05 00:36:53 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<visible>false</visible>
+<predefined>false</predefined>
+<final>false</final>
+<instantiable>true</instantiable>
+</StructuredType>

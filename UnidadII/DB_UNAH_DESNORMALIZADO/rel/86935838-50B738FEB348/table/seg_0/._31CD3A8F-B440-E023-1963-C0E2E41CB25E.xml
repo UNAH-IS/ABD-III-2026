@@ -1,0 +1,9 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="._31CD3A8F-B440-E023-1963-C0E2E41CB25E" name="TABLE_10">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-05 00:36:53 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+</Table>

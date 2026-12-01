@@ -1,0 +1,233 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="74273768-81E0-1CEA-2B68-8DFA0BD8E155" name="TBL_ALUMNOS">
+<createdBy>ErickVladimir</createdBy>
+<createdTime>2017-02-03 19:44:36 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<ordsAlias>table_4</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CODIGO_ALUMNO" id="33658C28-298F-0A03-E5AB-FBC9B1D11064">
+<createdBy>ErickVladimir</createdBy>
+<createdTime>2017-02-03 19:49:50 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NUMERO_CUENTA" id="1576B8C3-BB31-3578-657E-EBD22E849ABC">
+<createdBy>ErickVladimir</createdBy>
+<createdTime>2017-02-03 19:44:36 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<dataTypeSize>11</dataTypeSize>
+<ownDataTypeParameters>11,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PROMEDIO" id="A802C49B-2CC5-EE99-734C-D8AB11577C6B">
+<createdBy>ErickVladimir</createdBy>
+<createdTime>2017-02-03 19:44:36 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="GENERO" id="3E031F12-8055-D0E6-879D-67A67DFD3B0E">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-10 00:26:30 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CAMPUS" id="64C387D7-8EE5-29D5-970F-965A8DFA0E05">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-10 00:26:30 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>300</dataTypeSize>
+<ownDataTypeParameters>300,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_IDENTIFICACION" id="8AF7DC7E-3A22-8F26-5ACA-C2B17BB5CB10">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-10 00:26:30 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ESTADO_CIVIL" id="58E734C9-7511-6A91-106C-D57DF4B00699">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-10 00:26:30 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOMBRE" id="FAB0784D-0F03-E241-0213-04F6AB5479DC">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-10 00:26:30 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="APELLIDO" id="EC8DD8C2-6B50-CB76-DE3C-6029AB780412">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-10 00:26:30 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_NACIMIENTO" id="12F3D28E-3353-DA3D-32FF-6C1CB71A8E1A">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-10 00:26:30 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IDENTIFICACION" id="4B5687B8-7AE7-2D9F-57F6-C6552F4494BF">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-10 00:26:30 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DIRECCION" id="9349E229-B3A2-9FBD-D876-96B9DE239F21">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-10 00:26:30 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500</dataTypeSize>
+<ownDataTypeParameters>500,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TELEFONO" id="F01993A3-BC29-3EFC-AA99-09EAF6D3DAE8">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-10 00:26:30 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CORREO_ELECTRONICO" id="B8E61FE9-2CE3-0C67-8557-C993D4245084">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-10 00:26:30 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CODIGO_LUGAR_NACIMIENTO" id="91128507-5B92-69B9-3387-9FBC3771C268">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-11 00:32:51 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E0337777-7688-0FB2-7023-CB2478B4B78F" referredColumn="4B0136C8-4064-59EF-D32B-07DDB1AC53A1"/>
+</associations>
+</Column>
+<Column name="CODIGO_LUGAR_RESIDENCIA" id="5AC26F26-A95C-308F-7CEA-4300EA95D45A">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-11 00:32:57 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1CBCE987-CECC-5E10-87FB-737E144EA858" referredColumn="4B0136C8-4064-59EF-D32B-07DDB1AC53A1"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2E3CF7A9-361E-CAEB-9A97-A3C6F4740D12" name="TBL_ALUMNOS_PK">
+<createdBy>ErickVladimir</createdBy>
+<createdTime>2017-02-03 19:53:39 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="33658C28-298F-0A03-E5AB-FBC9B1D11064"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1AF64F95-3804-C8FC-8CAA-66880B63AF17" name="TBL_ALUMNOS_TBL_LUGARES_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-11 00:32:51 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="91128507-5B92-69B9-3387-9FBC3771C268"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="50D90D34-3733-14F2-3547-55FB82ADD55F" name="TBL_ALUMNOS_TBL_LUGARES_FKv2">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-11 00:32:57 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5AC26F26-A95C-308F-7CEA-4300EA95D45A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

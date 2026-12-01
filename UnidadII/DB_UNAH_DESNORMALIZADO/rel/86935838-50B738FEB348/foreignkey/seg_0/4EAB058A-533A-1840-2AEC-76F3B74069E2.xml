@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="4EAB058A-533A-1840-2AEC-76F3B74069E2" containerWithKeyObject="53A05788-3D26-2BA4-9B55-3262753A212B" localFKIndex="2CC369B9-5E89-59CC-5EB4-6D18A37E2BCE" name="CARR_X_ALU_ALU_FK">
+<createdBy>erick</createdBy>
+<createdTime>2026-11-10 00:34:14 UTC</createdTime>
+<ownerDesignName>DB_UNAH_DESNORMALIZADO</ownerDesignName>
+<referredTableLongName>TBL_ALUMNOS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>74273768-81E0-1CEA-2B68-8DFA0BD8E155</referredTableID>
+<keyObject>2E3CF7A9-361E-CAEB-9A97-A3C6F4740D12</keyObject>
+<referredKeyID>2E3CF7A9-361E-CAEB-9A97-A3C6F4740D12</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CODIGO_ALUMNO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
